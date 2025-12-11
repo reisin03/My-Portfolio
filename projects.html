@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Renz Julius F. Placido - Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline-light ms-3" href="resume.pdf" target="_blank">Resume</a>
+      </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 accent">My Projects</h2>
+    <div class="row g-4">
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="assets/images/project 2.png" class="card-img-top" alt="Project Screenshot">
+          <div class="card-body">
+            <h5 class="card-title">HTML Portfolio</h5>
+            <p class="card-text">A personal portfolio website created entirely with HTML, showcasing my biography, skills, projects, and contact information. Designed as a simple multipage site without additional frameworks, demonstrating clean structure, semantic markup, and responsive design principles.. Tools used: HTML.</p>
+            <a href="https://github.com/reisin03/html-portfolio" target="_blank" class="btn btn-primary">View Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="assets/images/candidat-who_logo.jpg" class="card-img-top" alt="Project Screenshot">
+          <div class="card-body">
+            <h5 class="card-title">Candidat.Who?</h5>
+            <p class="card-text">A Barangay Bonuan Binloc Officials Information System. Tools used: HTML, CSS, JS, Bootstrap, Laravel, MySQL.</p>
+            <a href="https://github.com/reisin03/Candidat.Who/tree/main" target="_blank" class="btn btn-primary">View Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="assets/images/project 3.png" class="card-img-top" alt="Project Screenshot">
+          <div class="card-body">
+            <h5 class="card-title">Midterm Laboratory Activity 1</h5>
+            <p class="card-text">Our first laboratory in the Midterm. Tools used: HTML, CSS</p>
+            <a href="https://github.com/reisin03/Midterm-Lab-Act-1" target="_blank" class="btn btn-primary">View Code</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer text-center py-3 bg-dark text-light">
+  <p class="mb-0">© <span id="year"></span> Renz Julius Placido</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

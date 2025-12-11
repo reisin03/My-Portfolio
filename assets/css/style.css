@@ -1,0 +1,104 @@
+/* ----------------------------
+   GLOBAL STYLES
+---------------------------- */
+html {
+  height: 100%;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 80px; /* space for fixed navbar */
+  background-color: #0d1b2a;
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Accent color */
+.accent {
+  color: #4dc3ff; /* bright blue for your name */
+  font-weight: 700;
+}
+
+
+/* ----------------------------
+   NAVBAR
+---------------------------- */
+.navbar-dark .navbar-brand {
+  font-weight: 700;
+}
+.navbar-dark .nav-link {
+  color: #e5e5e5;
+  transition: 0.3s;
+}
+.navbar-dark .nav-link:hover,
+.navbar-dark .nav-link.active {
+  color: #4dc3ff;
+}
+
+/* ----------------------------
+   HERO SECTION
+---------------------------- */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #001d3d, #003566); /* dark gradient */
+  color: #fff; /* ensure text is white */
+}
+
+
+/* PROFILE IMAGE */
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: contain;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  background: #fff;
+}
+
+/* PROJECT CARDS */
+.card-img-top {
+  height: auto;
+  max-height: 200px;
+  object-fit: contain;
+  background: #fff;
+}
+
+/* BUTTON */
+.btn-light {
+  background-color: #fff;
+  color: #001d3d;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-light:hover {
+  background-color: #ccecff;
+  color: #001d3d;
+}
+
+/* FOOTER */
+footer.footer {
+  background-color: #0a1623;
+  margin-top: auto;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 767px) {
+  .hero-section {
+    padding: 80px 15px;
+  }
+  .profile-photo {
+    width: 160px;
+    height: 160px;
+  }
+}
